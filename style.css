@@ -1,0 +1,17 @@
+body{
+font-family:Arial,sans-serif;
+background:#f2f2f2;
+text-align:center;
+padding-top:80px;
+}
+.container{
+background:white;
+width:400px;
+margin:auto;
+padding:30px;
+border-radius:10px;
+box-shadow:0 0 10px #ccc;
+}
+input{padding:10px;width:200px;}
+button{padding:10px 20px;cursor:pointer;}
+#mensagem{font-weight:bold;margin-top:20px;}
